@@ -1,0 +1,8 @@
+# Python and JSON bytes are part of the release fingerprint.
+*.py -text
+*.json -text
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
